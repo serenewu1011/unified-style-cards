@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>好提示詞的 5 個要素 — 海報</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+  /* 這一頁只放「位置與大小」,顏色、字體、線條、陰影全部來自 style.css */
+  .abs { position: absolute; }
+  .rows { position: absolute; left: 84px; top: 566px; width: 1072px;
+          display: flex; flex-direction: column; gap: 14px; }
+  .row { display: flex; align-items: center; gap: 28px; height: 124px; padding: 0 44px; }
+  .row .num { width: 60px; height: 70px; font-size: 34px; }
+  .row .kw { width: 230px; flex: none; display: flex; flex-direction: column; gap: 2px; }
+  .row .kw .h { font-size: 50px; line-height: 1.1; }
+  .row .kw .en { font-size: 20px; }
+  .row .txt { border-left: var(--line2) solid var(--tea); padding-left: 30px; }
+  .row .q  { font-family: var(--font-serif); font-size: 36px; font-weight: 700; line-height: 1.3; }
+  .row .ex { font-size: 30px; line-height: 1.5; }
+  .combo { left: 84px; top: 1268px; width: 1072px; padding: 34px 40px 34px; }
+  .combo .chip { font-size: 24px; margin-bottom: 10px; }
+  .combo .sentence { font-size: 31px; line-height: 1.85; }
+  .mk { display: inline-grid; width: 30px; height: 36px; font-size: 18px; border-width: 2px;
+        vertical-align: middle; margin-right: 8px; }
+  .trick { left: 84px; top: 1546px; width: 1072px; padding: 24px 20px; display: flex;
+           align-items: center; justify-content: center; gap: 22px; }
+  .trick .chip { font-size: 24px; flex: none; }
+  .trick .p { font-family: var(--font-serif); font-size: 32px; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="page page--poster">
+  <div class="content">
+
+    <!-- 固定元素 1:系列標示 -->
+    <div class="series" style="left:84px; right:84px; top:72px;">拱拱的 AI 畫圖小教室</div>
+
+    <!-- 固定元素 2:標題銘牌 -->
+    <h1 class="title abs" style="left:84px; top:120px; font-size:96px;">好提示詞的<br>5 個要素</h1>
+    <p class="subtitle abs" style="left:92px; top:440px;">說得<span class="hl">越具體</span>，畫得越像你想的</p>
+    <div class="orn" style="left:84px; right:84px; top:524px;"><i class="dia"></i></div>
+
+    <!-- 角色:拱拱(揮手) -->
+    <div class="mascot" style="left:846px; top:108px; width:330px;"><img src="../assets/arch-wave.svg" alt="拱拱"></div>
+
+    <!-- 五個要素(白 → 奶油 → 淺奶茶 → 白 → 奶油),羅馬數字拱形徽章 -->
+    <div class="rows">
+      <div class="box box--white row">
+        <div class="num num--cream">I</div>
+        <div class="kw"><h2 class="h">主體</h2><span class="en">Subject</span></div>
+        <div class="txt"><p class="p q">畫什麼？</p><p class="p ex">例：一隻戴貝雷帽的柴犬</p></div>
+      </div>
+      <div class="box box--cream row">
+        <div class="num">II</div>
+        <div class="kw"><h2 class="h">風格</h2><span class="en">Style</span></div>
+        <div class="txt"><p class="p q">什麼畫風？</p><p class="p ex">例：水彩繪本風</p></div>
+      </div>
+      <div class="box box--latte row">
+        <div class="num">III</div>
+        <div class="kw"><h2 class="h">構圖</h2><span class="en">Composition</span></div>
+        <div class="txt"><p class="p q">怎麼擺？</p><p class="p ex">例：正面半身特寫</p></div>
+      </div>
+      <div class="box box--white row">
+        <div class="num num--cream">IV</div>
+        <div class="kw"><h2 class="h">色調</h2><span class="en">Color</span></div>
+        <div class="txt"><p class="p q">什麼顏色與光線？</p><p class="p ex">例：暖黃色的晨光</p></div>
+      </div>
+      <div class="box box--cream row">
+        <div class="num">V</div>
+        <div class="kw"><h2 class="h">細節</h2><span class="en">Details</span></div>
+        <div class="txt"><p class="p q">補充與限制？</p><p class="p ex">例：背景留白、不要文字</p></div>
+      </div>
+    </div>
+
+    <!-- 組合起來:五段文字用羅馬數字與上面五列對應 -->
+    <div class="box box--white combo abs">
+      <span class="chip">組合起來，就是一句完整的提示詞</span>
+      <p class="p sentence">
+        <span class="num num--cream mk">I</span><span class="hl">一隻戴貝雷帽的柴犬</span>，
+        <span class="num num--cream mk">II</span><span class="hl">水彩繪本風</span>，<br>
+        <span class="num num--cream mk">III</span><span class="hl">正面半身特寫</span>，
+        <span class="num num--cream mk">IV</span><span class="hl">暖黃色的晨光</span>，
+        <span class="num num--cream mk">V</span><span class="hl">背景留白、不要文字</span>。
+      </p>
+    </div>
+
+    <!-- 小撇步(上下雙線 + 菱形) -->
+    <div class="note trick abs">
+      <span class="chip">小撇步</span>
+      <p class="p">一次只改一個地方，才知道是哪個字讓畫面變了。</p>
+    </div>
+
+    <!-- 固定元素 5:頁尾 -->
+    <div class="stamp" style="left:84px; right:84px; top:1668px;">ARCH · No.02 · 海報</div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>畫圖流程 — 簡報 2/3</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+  /* 這一頁只放「位置與大小」,顏色、字體、線條、陰影全部來自 style.css */
+  .abs { position: absolute; }
+  .steps { position: absolute; left: 96px; top: 296px; width: 1728px; display: flex; gap: 40px; }
+  .st { width: 402px; height: 452px; padding: 32px 30px; display: flex; flex-direction: column; align-items: center; }
+  .st .top { display: flex; align-items: center; gap: 16px; align-self: flex-start; }
+  .st .num { width: 54px; height: 62px; font-size: 30px; }
+  .st .h { font-size: 42px; }
+  .st .pic { width: 150px; margin: 18px 0 20px; flex: none; }
+  .st .p { font-size: 29px; text-align: center; line-height: 1.6; }
+  .go { position: absolute; top: 500px; width: 40px; height: 56px; z-index: 3; }
+  .tipnote { left: 96px; top: 800px; width: 1120px; padding: 24px 20px; display: flex; align-items: center; justify-content: center; gap: 22px; }
+  .tipnote .chip { font-size: 24px; flex: none; }
+  .tipnote .p { font-family: var(--font-serif); font-size: 36px; font-weight: 700; }
+  .cap { left: 104px; top: 934px; font-size: 26px; opacity: .85; }
+</style>
+</head>
+<body>
+<div class="page page--slide">
+  <div class="content">
+
+    <!-- 固定元素 1:系列標示 -->
+    <div class="series" style="left:96px; right:96px; top:72px;">拱拱的 AI 畫圖小教室</div>
+
+    <!-- 固定元素 2:標題銘牌 -->
+    <h1 class="title abs" style="left:96px; top:120px; font-size:76px;">畫圖流程：從一句話到一張圖</h1>
+
+    <!-- 四個步驟(白 → 奶油 → 淺奶茶 → 白) -->
+    <div class="steps">
+      <div class="box box--white st">
+        <div class="top"><div class="num num--cream">I</div><h2 class="h">你說想法</h2></div>
+        <div class="pic">
+          <svg viewBox="0 0 140 180">
+            <path class="f-white ln" stroke-width="2.5" d="M14 76 h112 a8 8 0 0 1 8 8 v34 a8 8 0 0 1 -8 8 h-76 l-16 16 v-16 h-20 a8 8 0 0 1 -8 -8 v-34 a8 8 0 0 1 8 -8z"/>
+            <text class="t-serif f-ink" x="70" y="108" font-size="30" text-anchor="middle">一隻貓</text>
+          </svg>
+        </div>
+        <p class="p">用一句話描述<br>想要的畫面。</p>
+      </div>
+
+      <div class="box box--cream st">
+        <div class="top"><div class="num">II</div><h2 class="h">整理指令</h2></div>
+        <div class="pic">
+          <svg viewBox="0 0 140 180">
+            <rect class="f-white ln" stroke-width="2.5" x="28" y="52" width="84" height="112" rx="6"/>
+            <rect class="f-latte ln" stroke-width="2.5" x="52" y="44" width="36" height="16" rx="4"/>
+            <g class="ln" stroke-width="3.5">
+              <path d="M42 90 l6 6 l10 -12"/><path d="M68 92 h30"/>
+              <path d="M42 118 l6 6 l10 -12"/><path d="M68 120 h30"/>
+              <path d="M42 146 l6 6 l10 -12"/><path d="M68 148 h20"/>
+            </g>
+          </svg>
+        </div>
+        <p class="p">聊天機器人補足細節，<br>整理成畫圖指令。</p>
+      </div>
+
+      <div class="box box--latte st">
+        <div class="top"><div class="num">III</div><h2 class="h">模型生成</h2></div>
+        <div class="pic"><img src="../assets/scene.svg" alt=""><img src="../assets/noise.svg" alt="" style="opacity:.55"></div>
+        <p class="p">圖像模型把指令<br>畫成圖片。</p>
+      </div>
+
+      <div class="box box--white st">
+        <div class="top"><div class="num num--cream">IV</div><h2 class="h">回到對話</h2></div>
+        <div class="pic"><img src="../assets/scene.svg" alt=""></div>
+        <p class="p">圖片出現在對話裡，<br>還能繼續修改。</p>
+      </div>
+    </div>
+
+    <!-- 步驟之間的細線箭頭 -->
+    <svg class="go" style="left:498px;" viewBox="0 0 40 56"><path class="ln" stroke-width="4" d="M10 8 L30 28 L10 48"/></svg>
+    <svg class="go" style="left:940px;" viewBox="0 0 40 56"><path class="ln" stroke-width="4" d="M10 8 L30 28 L10 48"/></svg>
+    <svg class="go" style="left:1382px;" viewBox="0 0 40 56"><path class="ln" stroke-width="4" d="M10 8 L30 28 L10 48"/></svg>
+
+    <!-- 小提醒(上下雙線 + 菱形)+ 備註 -->
+    <div class="note tipnote abs">
+      <span class="chip">小提醒</span>
+      <p class="p">不滿意？直接說「改成夜晚」，它會再畫一次。</p>
+    </div>
+    <p class="p cap abs">※ 不同產品的細節會不太一樣，這是常見的做法。</p>
+
+    <!-- 角色:拱拱(思考) -->
+    <div class="mascot" style="left:1540px; top:762px; width:250px;"><img src="../assets/arch-think.svg" alt="拱拱"></div>
+
+    <!-- 固定元素 5:頁尾 -->
+    <div class="stamp" style="left:96px; right:96px; top:984px;">ARCH · No.03 · 簡報 2/3</div>
+  </div>
+</div>
+</body>
+</html>

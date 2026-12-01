@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>想要風格一致？把風格寫成規則 — 簡報 3/3</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+  /* 這一頁只放「位置與大小」,顏色、字體、線條、陰影全部來自 style.css */
+  .abs { position: absolute; }
+  .rules { position: absolute; left: 96px; top: 296px; width: 1180px; display: grid;
+           grid-template-columns: 1fr 1fr; gap: 32px 40px; }
+  .rule { height: 234px; padding: 28px 34px; display: flex; flex-direction: column; }
+  .rule .top { display: flex; align-items: center; gap: 16px; }
+  .rule .num { width: 50px; height: 58px; font-size: 28px; }
+  .rule .h { font-size: 44px; }
+  .rule .row { display: flex; align-items: center; gap: 24px; flex: 1; }
+  .rule .p { font-size: 30px; line-height: 1.6; }
+  .rule svg, .rule img { flex: none; }
+  .closing { left: 96px; top: 832px; width: 1180px; padding: 24px 20px; display: flex; align-items: center; justify-content: center; gap: 22px; }
+  .closing .chip { font-size: 24px; flex: none; }
+  .closing .p { font-family: var(--font-serif); font-size: 36px; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="page page--slide">
+  <div class="content">
+
+    <!-- 固定元素 1:系列標示 -->
+    <div class="series" style="left:96px; right:96px; top:72px;">拱拱的 AI 畫圖小教室</div>
+
+    <!-- 固定元素 2:標題銘牌 -->
+    <h1 class="title abs" style="left:96px; top:120px; font-size:76px;">想要風格一致？把風格寫成規則</h1>
+
+    <!-- 四條規則(白 → 奶油 → 淺奶茶 → 白) -->
+    <div class="rules">
+      <div class="box box--white rule">
+        <div class="top"><div class="num num--cream">I</div><h2 class="h">色調</h2></div>
+        <div class="row">
+          <svg viewBox="0 0 150 70" width="150" height="70">
+            <g class="ln" stroke-width="2.5">
+              <circle class="f-wall" cx="18" cy="18" r="14"/><circle class="f-white" cx="52" cy="18" r="14"/>
+              <circle class="f-cream" cx="86" cy="18" r="14"/><circle class="f-latte" cx="120" cy="18" r="14"/>
+              <circle class="f-tea" cx="35" cy="52" r="14"/><circle class="f-ink" cx="69" cy="52" r="14"/>
+              <circle class="f-blush" cx="103" cy="52" r="14"/>
+            </g>
+          </svg>
+          <p class="p">固定色票，<br>只用淺色系。</p>
+        </div>
+      </div>
+
+      <div class="box box--cream rule">
+        <div class="top"><div class="num">II</div><h2 class="h">筆觸</h2></div>
+        <div class="row">
+          <svg viewBox="0 0 150 80" width="150" height="80">
+            <rect class="f-white ln" stroke-width="3" x="8" y="8" width="134" height="64" rx="3"/>
+            <rect class="f-none ln" stroke-width="1.5" x="17" y="17" width="116" height="46" rx="2"/>
+          </svg>
+          <p class="p">固定細線與<br>雙線框。</p>
+        </div>
+      </div>
+
+      <div class="box box--latte rule">
+        <div class="top"><div class="num">III</div><h2 class="h">角色</h2></div>
+        <div class="row">
+          <img src="../assets/arch-point.svg" alt="拱拱" width="138">
+          <p class="p">每張都用<br>同一個主角。</p>
+        </div>
+      </div>
+
+      <div class="box box--white rule">
+        <div class="top"><div class="num num--cream">IV</div><h2 class="h">構圖</h2></div>
+        <div class="row">
+          <svg viewBox="0 0 150 90" width="150" height="90">
+            <rect class="f-wall ln" stroke-width="3" x="6" y="6" width="138" height="78" rx="2"/>
+            <path class="ln" stroke-width="2" d="M16 18 h40"/>
+            <rect class="f-cream ln" stroke-width="2" x="16" y="26" width="80" height="16" rx="2"/>
+            <rect class="f-white ln" stroke-width="2" x="16" y="50" width="52" height="24" rx="2"/>
+            <rect class="f-latte ln" stroke-width="2" x="76" y="50" width="52" height="24" rx="2"/>
+          </svg>
+          <p class="p">固定頁首、頁尾<br>與雙線外框。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 收尾 -->
+    <div class="note closing abs">
+      <span class="chip">做法</span>
+      <p class="p">把規則寫進<span class="hl">專案指示</span>，每次出圖都照著做。</p>
+    </div>
+
+    <!-- 角色:拱拱(歡呼)+ 對話框 -->
+    <div class="bubble" style="left:1340px; top:322px; width:300px; padding:14px 0; font-size:38px;">規則越具體，<br>風格越穩！</div>
+    <div class="mascot" style="left:1360px; top:446px; width:430px;"><img src="../assets/arch-cheer.svg" alt="拱拱"></div>
+
+    <!-- 固定元素 5:頁尾 -->
+    <div class="stamp" style="left:96px; right:96px; top:984px;">ARCH · No.03 · 簡報 3/3</div>
+  </div>
+</div>
+</body>
+</html>
